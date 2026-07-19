@@ -311,6 +311,22 @@ Create the release archive and print its Swift Package checksum with:
 ./Scripts/package-release.sh 0.1.0
 ```
 
+The script writes the zipped XCFramework and a `.sha256` checksum file under
+`.build/releases`.
+
+GitHub Actions publishes these files automatically when a version tag is pushed.
+For example:
+
+```bash
+git tag -a v0.1.0 -m "Foqos Tectonic 0.1.0"
+git push origin v0.1.0
+```
+
+The release workflow runs the Swift and Flutter tests before creating the GitHub
+Release. It uses the tag name as the package version and generates release notes
+from the commits since the previous tag. A normal branch push runs CI but does not
+publish a release.
+
 The TeX resource bundle is intentionally kept separate from the binary because developers may need to audit, reduce, or replace it. Removing package files without rebuilding and testing the format can break compilation.
 
 ## Security and platform limits
