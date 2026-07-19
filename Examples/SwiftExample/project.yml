@@ -1,0 +1,31 @@
+name: FoqosTectonicExample
+options:
+  minimumXcodeGenVersion: 2.40.0
+packages:
+  FoqosTectonic:
+    path: ../..
+targets:
+  FoqosTectonicExample:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - Sources
+    dependencies:
+      - package: FoqosTectonic
+        product: FoqosTectonicRuntime
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.foqos.tectonic.example
+        PRODUCT_NAME: FoqosTectonicExample
+        SWIFT_VERSION: 5.0
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO
+        "EXCLUDED_ARCHS[sdk=iphonesimulator*]": x86_64
+schemes:
+  FoqosTectonicExample:
+    build:
+      targets:
+        FoqosTectonicExample: all
+    run:
+      config: Debug

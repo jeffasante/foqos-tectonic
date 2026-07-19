@@ -1,0 +1,28 @@
+PODS:
+  - Flutter (1.0.0)
+  - foqos_tectonic (0.1.0):
+    - Flutter
+  - printing (1.0.0):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - foqos_tectonic (from `.symlinks/plugins/foqos_tectonic/ios`)
+  - printing (from `.symlinks/plugins/printing/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  foqos_tectonic:
+    :path: ".symlinks/plugins/foqos_tectonic/ios"
+  printing:
+    :path: ".symlinks/plugins/printing/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  foqos_tectonic: b5532b840789c50c1b3674c4daec2d120d5054a2
+  printing: 54ff03f28fe9ba3aa93358afb80a8595a071dd07
+
+PODFILE CHECKSUM: a080d6a3947ab3829da43a2f939abf90a6d94d92
+
+COCOAPODS: 1.16.2

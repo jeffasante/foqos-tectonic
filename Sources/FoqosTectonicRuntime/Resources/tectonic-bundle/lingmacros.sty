@@ -1,0 +1,16 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{lingmacros}[2026/07/18 Foqos offline compatibility subset]
+
+\newcounter{sentence}
+\newcommand{\enumsentence}[1]{%
+  \refstepcounter{sentence}%
+  \par\noindent(\thesentence)\quad #1\par
+}
+\newcommand{\ex}[1]{#1}
+\newcommand{\shortex}[4]{%
+  \begin{tabular}[t]{*{#1}{l}}%
+    #2\\%
+    #3%
+  \end{tabular}\\%
+  \emph{#4}%
+}

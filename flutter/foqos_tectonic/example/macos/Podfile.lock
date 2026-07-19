@@ -1,0 +1,28 @@
+PODS:
+  - FlutterMacOS (1.0.0)
+  - foqos_tectonic (0.1.0):
+    - FlutterMacOS
+  - printing (1.0.0):
+    - FlutterMacOS
+
+DEPENDENCIES:
+  - FlutterMacOS (from `Flutter/ephemeral`)
+  - foqos_tectonic (from `Flutter/ephemeral/.symlinks/plugins/foqos_tectonic/macos`)
+  - printing (from `Flutter/ephemeral/.symlinks/plugins/printing/macos`)
+
+EXTERNAL SOURCES:
+  FlutterMacOS:
+    :path: Flutter/ephemeral
+  foqos_tectonic:
+    :path: Flutter/ephemeral/.symlinks/plugins/foqos_tectonic/macos
+  printing:
+    :path: Flutter/ephemeral/.symlinks/plugins/printing/macos
+
+SPEC CHECKSUMS:
+  FlutterMacOS: d0db08ddef1a9af05a5ec4b724367152bb0500b1
+  foqos_tectonic: f1efd208ae140604f76e579e850864c63ea52469
+  printing: c4cf83c78fd684f9bc318e6aadc18972aa48f617
+
+PODFILE CHECKSUM: c3dfa49fe1718ff539b25a86b1e83753ef88ae4d
+
+COCOAPODS: 1.16.2

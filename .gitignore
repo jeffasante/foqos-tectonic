@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+Examples/SwiftExample/*.xcodeproj/xcuserdata/
+Examples/SwiftExample/*.xcodeproj/project.xcworkspace/xcuserdata/
+flutter/foqos_tectonic/.dart_tool/
+flutter/foqos_tectonic/build/
+flutter/foqos_tectonic/pubspec.lock
+flutter/foqos_tectonic/example/.dart_tool/
+flutter/foqos_tectonic/example/build/
+flutter/foqos_tectonic/example/ios/Pods/
+flutter/foqos_tectonic/example/macos/Pods/
+flutter/foqos_tectonic/example/ios/.symlinks/
+flutter/foqos_tectonic/example/macos/Flutter/ephemeral/
