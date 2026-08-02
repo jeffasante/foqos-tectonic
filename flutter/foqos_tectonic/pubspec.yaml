@@ -1,6 +1,6 @@
 name: foqos_tectonic
 description: Offline Tectonic XeTeX compilation for Flutter on iOS and macOS.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/jeffasante/foqos-tectonic
 repository: https://github.com/jeffasante/foqos-tectonic
 issue_tracker: https://github.com/jeffasante/foqos-tectonic/issues

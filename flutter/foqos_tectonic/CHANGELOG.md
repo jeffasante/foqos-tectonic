@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Added the Flutter example image to the pub.dev README.
+- Fixed macOS framework packaging for CocoaPods consumers.
+
 ## 0.1.0
 
 - Added offline LaTeX-to-PDF compilation for iOS and macOS.
