@@ -12,7 +12,7 @@ Pod::Spec.new do |spec|
   spec.platform         = :osx, '11.0'
   spec.swift_version    = '5.0'
   spec.static_framework = true
-  spec.vendored_frameworks = 'FoqosTectonic.xcframework'
+  spec.vendored_frameworks = '../ios/FoqosTectonic.xcframework'
   spec.pod_target_xcconfig = {
     'EXCLUDED_ARCHS[sdk=macosx*]' => 'x86_64'
   }
