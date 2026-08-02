@@ -3,5 +3,4 @@
 build/
 example/.dart_tool/
 example/build/
-macos/FoqosTectonic.xcframework
 pubspec.lock

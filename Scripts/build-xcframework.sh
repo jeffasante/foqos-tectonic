@@ -8,6 +8,8 @@ BRIDGE_ROOT="$REPO_ROOT/Native/bridge"
 TARGET_DIR="$REPO_ROOT/.build/cargo-target"
 LIB_STAGE="$REPO_ROOT/.build/xcframework-libs"
 OUTPUT="$REPO_ROOT/Frameworks/FoqosTectonic.xcframework"
+FLUTTER_IOS_OUTPUT="$REPO_ROOT/flutter/foqos_tectonic/ios/FoqosTectonic.xcframework"
+FLUTTER_MACOS_OUTPUT="$REPO_ROOT/flutter/foqos_tectonic/macos/FoqosTectonic.xcframework"
 
 if [[ ! -d "$TECTONIC_ROOT/.git" ]]; then
   "$SCRIPT_DIR/setup-sources.sh"
@@ -73,4 +75,18 @@ xcodebuild -create-xcframework \
   -headers "$REPO_ROOT/Native/include" \
   -output "$OUTPUT"
 
+rm -rf "$FLUTTER_IOS_OUTPUT" "$FLUTTER_MACOS_OUTPUT"
+xcodebuild -create-xcframework \
+  -library "$LIB_STAGE/ios/libFoqosTectonic.a" \
+  -headers "$REPO_ROOT/Native/include" \
+  -library "$LIB_STAGE/ios-simulator/libFoqosTectonic.a" \
+  -headers "$REPO_ROOT/Native/include" \
+  -output "$FLUTTER_IOS_OUTPUT"
+xcodebuild -create-xcframework \
+  -library "$LIB_STAGE/macos/libFoqosTectonic.a" \
+  -headers "$REPO_ROOT/Native/include" \
+  -output "$FLUTTER_MACOS_OUTPUT"
+
 echo "Created $OUTPUT"
+echo "Created $FLUTTER_IOS_OUTPUT"
+echo "Created $FLUTTER_MACOS_OUTPUT"

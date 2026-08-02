@@ -1,0 +1,12 @@
+module FoqosTectonic {
+  header "foqos_tectonic.h"
+  export *
+  link "c++"
+  link "expat"
+  link "icucore"
+  link "z"
+  link framework "CoreFoundation"
+  link framework "CoreGraphics"
+  link framework "CoreText"
+  link framework "Foundation"
+}
