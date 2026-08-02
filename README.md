@@ -6,11 +6,7 @@ The compiler runs inside the application process. It does not launch a command-l
 
 This repository is a practical example of cross-compiling a Rust project with native C dependencies for Apple platforms, exposing a stable C ABI, wrapping that ABI in Swift, and making the same compiler available through a Flutter plugin.
 
-<img
-  src="docs/flutter-ios-example.png"
-  alt="Flutter example compiling an AMS math document on an iOS Simulator"
-  width="320"
->
+<img src="docs/flutter-ios-example.png" alt="Flutter example compiling an AMS math document on an iOS Simulator" width="320" />
 
 ## What the project contains
 
